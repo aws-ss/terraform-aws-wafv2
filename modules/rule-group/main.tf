@@ -8095,6 +8095,17 @@ resource "aws_wafv2_rule_group" "this" {
     }
   }
 
+  dynamic "custom_response_body" {
+    for_each = var.custom_response_body == null ? [] : var.custom_response_body
+    iterator = custom_response_body
+
+    content {
+      content      = lookup(custom_response_body.value, "content", null)
+      content_type = lookup(custom_response_body.value, "content_type", null)
+      key          = lookup(custom_response_body.value, "key", null)
+    }
+  }
+
   visibility_config {
     cloudwatch_metrics_enabled = var.visibility_config.cloudwatch_metrics_enabled
     metric_name                = var.visibility_config.metric_name

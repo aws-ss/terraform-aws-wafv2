@@ -35,6 +35,16 @@ variable "rule" {
   type        = any
 }
 
+variable "custom_response_body" {
+  description = "(Optional) Defines custom response bodies that can be referenced by custom_response actions."
+  type = list(object({
+    content      = string
+    content_type = string
+    key          = string
+  }))
+  default = []
+}
+
 variable "tags" {
   description = "(Optional) Map of key-value pairs to associate with the resource."
   type        = map(string)
