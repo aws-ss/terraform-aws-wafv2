@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+### [4.4.1](https://github.com/aws-ss/terraform-aws-wafv2/compare/v4.4.0...v4.4.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* bump AWS provider minimum version to 6.27.0 in submodules ([121e72e](https://github.com/aws-ss/terraform-aws-wafv2/commit/121e72ea05fdf91d5f8006044b2b1fa6b4d118a3))
+* missing support 'custom_response_body' on 'aws_wafv2_rule_group' ([4c3a37a](https://github.com/aws-ss/terraform-aws-wafv2/commit/4c3a37a9ff867ac04b2f87e6aaeee4a3ddcb82a7))
+
 ## [4.4.0](https://github.com/aws-ss/terraform-aws-wafv2/compare/v4.3.0...v4.4.0) (2026-10-03)
 
 
