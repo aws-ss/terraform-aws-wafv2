@@ -4,31 +4,10 @@ A Terraform module that creates Web Application Firewall (WAFV2).
 
 ## Available Features
 
-- Associate WebACL with one (ALB, API Gateway, Cognito User Pool)
-- Create IPSets
-- Create a WAFv2 Rule Group resource
-- Custom Response Body
-- Logging Configuration
-- Rule JSON
-- Statements
-  - AndStatement
-  - AsnMatchStatement
-  - ByteMatchStatement
-  - GeoMatchStatement
-  - IPSetReferenceStatement
-  - LabelMatchStatement
-  - ManagedRuleGroupStatement
-    - AWSManagedRulesACFPRuleSet
-    - AWSManagedRulesATPRuleSet
-    - AWSManagedRulesBotControlRuleSet
-    - AWSManagedRulesAntiDDoSRuleSet
-  - NotStatement
-  - OrStatement
-  - RateBasedStatement
-  - RegexPatternSetStatement
-  - SizeConstraintStatement
-  - SqliMatchStatement
-  - XssMatchStatement
+- **Web ACL**: Resource association, Request body inspection limit, Custom response, CAPTCHA/Challenge, Token domains, Logging
+- **Rules**: Managed rule groups, Rule group references, Rate-based rules, Custom rules, Rule JSON
+- **Rule groups**
+- **IP sets**
 
 ## Examples
 
