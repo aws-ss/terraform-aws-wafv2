@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.5.0](https://github.com/aws-ss/terraform-aws-wafv2/compare/v4.4.1...v4.5.0) (2027-01-02)
+
+
+### Features
+
+* support 'asn_match_statement' in nested and scope-down statements ([2bbb421](https://github.com/aws-ss/terraform-aws-wafv2/commit/2bbb42154b734eeddf4d7eb539c459ce620d4207))
+
+
+### Bug Fixes
+
+* 'custom_key' null error in 'rate_based_statement' on 'aws_wafv2_rule_group' ([9af3917](https://github.com/aws-ss/terraform-aws-wafv2/commit/9af39176c2d411e1724c809a7eca9419731281a7))
+
 ### [4.4.1](https://github.com/aws-ss/terraform-aws-wafv2/compare/v4.4.0...v4.4.1) (2026-12-31)
 
 
