@@ -4,10 +4,14 @@ A Terraform module that creates Web Application Firewall (WAFV2).
 
 ## Available Features
 
-- **Web ACL**: Resource association, Request body inspection limit, Custom response, CAPTCHA/Challenge, Token domains, Logging
-- **Rules**: Managed rule groups, Rule group references, Rate-based rules, Custom rules, Rule JSON
-- **Rule groups**
-- **IP sets**
+- **Web ACL**: Regional or CloudFront scope, with association to multiple regional resources, request body inspection limits, and token domains
+- **Managed rules**: Managed rule groups with version pinning, per-rule action overrides, and scope-down statements, including Bot Control, account takeover prevention, account creation fraud prevention, and Anti-DDoS
+- **Custom rules**: Match by IP, country, ASN, label, or request content, detect SQLi and XSS, and combine conditions with AND, OR, and NOT
+- **Rate limiting**: Aggregate by IP or custom keys such as headers, cookies, and URI paths, and limit only the traffic you choose
+- **Actions**: Allow, block, count, CAPTCHA, or challenge, with custom status codes, headers, and bodies for blocked requests
+- **Logging**: Send logs to CloudWatch Logs, S3, or Data Firehose, with filters and redacted fields
+- **Rule JSON**: Pass raw JSON through `rule_json` when rules need deeper nesting
+- **Submodules**: Reusable rule groups and IP sets
 
 ## Examples
 
